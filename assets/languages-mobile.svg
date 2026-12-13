@@ -2,15 +2,15 @@
 <title id="title">Languages in my repositories</title><desc id="desc">Share of code bytes across my public, non-fork repositories.</desc>
 <rect x=".5" y=".5" width="599" height="429" rx="16" fill="#13172b" stroke="#303450"/>
 <text x="28" y="42" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="600">Languages in my repositories</text>
-<rect x="28.000" y="72" width="530.269" height="16" fill="#c4b5fd"/>
-<rect x="558.269" y="72" width="6.564" height="16" fill="#7dd3fc"/>
-<rect x="564.832" y="72" width="4.594" height="16" fill="#f0abfc"/>
-<rect x="569.426" y="72" width="0.812" height="16" fill="#a5b4fc"/>
-<rect x="570.238" y="72" width="0.528" height="16" fill="#f9a8d4"/>
-<rect x="570.766" y="72" width="1.234" height="16" fill="#94a3b8"/>
+<rect x="28.000" y="72" width="525.892" height="16" fill="#c4b5fd"/>
+<rect x="553.892" y="72" width="6.505" height="16" fill="#7dd3fc"/>
+<rect x="560.398" y="72" width="4.558" height="16" fill="#f0abfc"/>
+<rect x="564.956" y="72" width="3.191" height="16" fill="#a5b4fc"/>
+<rect x="568.147" y="72" width="0.931" height="16" fill="#f9a8d4"/>
+<rect x="569.078" y="72" width="2.922" height="16" fill="#94a3b8"/>
 <circle cx="33.0" cy="129" r="4" fill="#c4b5fd"/>
 <text x="47.0" y="135" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">CSS</text>
-<text x="47.0" y="159" fill="#c4b5fd" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">97.5%</text>
+<text x="47.0" y="159" fill="#c4b5fd" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">96.7%</text>
 <circle cx="305.0" cy="129" r="4" fill="#7dd3fc"/>
 <text x="319.0" y="135" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">Shell</text>
 <text x="319.0" y="159" fill="#7dd3fc" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">1.2%</text>
@@ -18,14 +18,14 @@
 <text x="47.0" y="209" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">Python</text>
 <text x="47.0" y="233" fill="#f0abfc" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">0.8%</text>
 <circle cx="305.0" cy="203" r="4" fill="#a5b4fc"/>
-<text x="319.0" y="209" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">Lua</text>
-<text x="319.0" y="233" fill="#a5b4fc" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">0.1%</text>
+<text x="319.0" y="209" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">TypeScript</text>
+<text x="319.0" y="233" fill="#a5b4fc" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">0.6%</text>
 <circle cx="33.0" cy="277" r="4" fill="#f9a8d4"/>
-<text x="47.0" y="283" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">SCSS</text>
-<text x="47.0" y="307" fill="#f9a8d4" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">0.1%</text>
+<text x="47.0" y="283" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">HTML</text>
+<text x="47.0" y="307" fill="#f9a8d4" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">0.2%</text>
 <circle cx="305.0" cy="277" r="4" fill="#94a3b8"/>
 <text x="319.0" y="283" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">Other</text>
-<text x="319.0" y="307" fill="#94a3b8" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">0.2%</text>
+<text x="319.0" y="307" fill="#94a3b8" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">0.5%</text>
 <text x="28" y="384" fill="#b3b2cc" font-family="'DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="400">Share of code bytes; public non-fork repos.</text>
-<text x="28" y="410" fill="#a4a3c1" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="11" font-weight="400">UPDATED 2026-12-12</text>
+<text x="28" y="410" fill="#a4a3c1" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="11" font-weight="400">UPDATED 2026-12-13</text>
 </svg>
