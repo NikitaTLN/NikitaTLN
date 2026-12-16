@@ -2,18 +2,18 @@
 <title id="title">Languages in my repositories</title><desc id="desc">Share of code bytes across my public, non-fork repositories.</desc>
 <rect x=".5" y=".5" width="1199" height="299" rx="16" fill="#13172b" stroke="#303450"/>
 <text x="28" y="42" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="600">Languages in my repositories</text>
-<rect x="28.000" y="72" width="1097.728" height="16" fill="#c4b5fd"/>
-<rect x="1125.728" y="72" width="13.927" height="16" fill="#7dd3fc"/>
-<rect x="1139.655" y="72" width="13.570" height="16" fill="#f0abfc"/>
-<rect x="1153.224" y="72" width="9.508" height="16" fill="#a5b4fc"/>
-<rect x="1162.733" y="72" width="2.571" height="16" fill="#f9a8d4"/>
-<rect x="1165.304" y="72" width="6.696" height="16" fill="#94a3b8"/>
+<rect x="28.000" y="72" width="1091.819" height="16" fill="#c4b5fd"/>
+<rect x="1119.819" y="72" width="19.942" height="16" fill="#7dd3fc"/>
+<rect x="1139.761" y="72" width="13.492" height="16" fill="#f0abfc"/>
+<rect x="1153.253" y="72" width="9.454" height="16" fill="#a5b4fc"/>
+<rect x="1162.707" y="72" width="2.631" height="16" fill="#f9a8d4"/>
+<rect x="1165.337" y="72" width="6.663" height="16" fill="#94a3b8"/>
 <circle cx="33.0" cy="129" r="4" fill="#c4b5fd"/>
 <text x="47.0" y="135" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">CSS</text>
-<text x="47.0" y="159" fill="#c4b5fd" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">96.0%</text>
+<text x="47.0" y="159" fill="#c4b5fd" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">95.4%</text>
 <circle cx="414.3333333333333" cy="129" r="4" fill="#7dd3fc"/>
 <text x="428.3333333333333" y="135" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">TypeScript</text>
-<text x="428.3333333333333" y="159" fill="#7dd3fc" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">1.2%</text>
+<text x="428.3333333333333" y="159" fill="#7dd3fc" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">1.7%</text>
 <circle cx="795.6666666666666" cy="129" r="4" fill="#f0abfc"/>
 <text x="809.6666666666666" y="135" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">Shell</text>
 <text x="809.6666666666666" y="159" fill="#f0abfc" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">1.2%</text>
@@ -27,5 +27,5 @@
 <text x="809.6666666666666" y="193" fill="#f0f0ff" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19" font-weight="400">Other</text>
 <text x="809.6666666666666" y="217" fill="#94a3b8" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="400">0.6%</text>
 <text x="28" y="254" fill="#b3b2cc" font-family="'DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="400">Share of code bytes; public non-fork repos.</text>
-<text x="28" y="280" fill="#a4a3c1" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="11" font-weight="400">UPDATED 2026-12-14</text>
+<text x="28" y="280" fill="#a4a3c1" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="11" font-weight="400">UPDATED 2026-12-16</text>
 </svg>
